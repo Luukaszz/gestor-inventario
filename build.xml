@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="GestorInventario" default="default" basedir=".">
+    <description>Builds, tests, and runs the project GestorInventario.</description>
+    <import file="nbproject/build-impl.xml"/>
+    <target name="-post-jar">
+        <mkdir dir="${dist.dir}/lib"/>
+        <copy todir="${dist.dir}/lib" failonerror="false">
+            <fileset dir="lib" includes="*.jar"/>
+        </copy>
+    </target>
+</project>

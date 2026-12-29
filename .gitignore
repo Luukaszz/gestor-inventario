@@ -1,0 +1,17 @@
+# Arquivos de build e compilação do NetBeans
+build/
+dist/
+nbproject/private/
+
+# Pacotes compactados de entrega
+*.zip
+*.rar
+*.7z
+
+# Documentos auxiliares e materiais de etapas anteriores fora do código-fonte
+docs/
+Itens do projeto integrador 1/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
